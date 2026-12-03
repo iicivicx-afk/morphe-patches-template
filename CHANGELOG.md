@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/iicivicx-afk/morphe-patches-template/compare/v1.0.6...v1.1.0) (2026-12-03)
+
+### ✨ New Features
+
+* file rewrite ([ac1e980](https://github.com/iicivicx-afk/morphe-patches-template/commit/ac1e98094ab15b0dca95be0920659fa3ec0b5be3))
+
 ## [1.0.6](https://github.com/iicivicx-afk/morphe-patches-template/compare/v1.0.5...v1.0.6) (2026-11-25)
 
 ### 🐛 Bug Fixes
